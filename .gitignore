@@ -1,0 +1,9 @@
+.vscode
+.vscode/.advpl/_binary_class.prw
+.vscode/.advpl/_binary_functions.prw
+NG/Labproject01/.vscode
+NG/Labproject01/node_modules
+
+.agents/
+AGENTS.md
+CLAUDE.md
